@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" class="dark">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#0B0B0C" id="meta-theme-color" />
+        <meta
+            name="description"
+            content="Revive Fitness in Seawoods West, Navi Mumbai. Stay Fit, Feel Fit. Spacious floor, Jerai Being Strong machines, CrossFit turf and coaches who watch your form. Open 5:30 AM to midnight, from ₹250 a day."
+        />
+        <link rel="canonical" href="https://revivefitness.onrender.com/" />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Revive Fitness" />
+        <meta property="og:title" content="Revive Fitness | Stay Fit, Feel Fit | Gym in Seawoods West, Navi Mumbai" />
+        <meta
+            property="og:description"
+            content="Stay Fit, Feel Fit. Spacious floor, serious machines, coaches who watch your form. Open till midnight in Seawoods West. Memberships from ₹250 a day."
+        />
+        <meta property="og:url" content="https://revivefitness.onrender.com/" />
+        <meta property="og:image" content="https://revivefitness.onrender.com/assets/img/gym-floor-one-1280.webp" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Revive Fitness | Stay Fit, Feel Fit | Gym in Seawoods West, Navi Mumbai" />
+        <meta
+            name="twitter:description"
+            content="Stay Fit, Feel Fit. Spacious floor, serious machines, coaches who watch your form. Open till midnight in Seawoods West. Memberships from ₹250 a day."
+        />
+        <meta name="twitter:image" content="https://revivefitness.onrender.com/assets/img/gym-floor-one-1280.webp" />
+        <link rel="icon" type="image/png" href="%PUBLIC_URL%/favicon.png" />
+        <link rel="apple-touch-icon" href="%PUBLIC_URL%/favicon.png" />
+        <link rel="preload" as="image" href="%PUBLIC_URL%/assets/img/gym-floor-one-1280.webp" />
+        <link rel="stylesheet" href="%PUBLIC_URL%/assets/fonts/fonts.css" />
+        <script>
+            (function () {
+                try {
+                    var stored = localStorage.getItem("revive_theme");
+                    var dark = stored ? stored === "dark" : true;
+                    var lang = localStorage.getItem("revive_lang");
+                    var root = document.documentElement;
+                    root.classList.toggle("dark", dark);
+                    root.style.colorScheme = dark ? "dark" : "light";
+                    root.style.backgroundColor = dark ? "#0B0B0C" : "#F8F7F5";
+                    var m = document.getElementById("meta-theme-color");
+                    if (m) m.setAttribute("content", dark ? "#0B0B0C" : "#F8F7F5");
+                    if (lang === "hi" || lang === "mr" || lang === "en") root.lang = lang;
+                } catch (e) {}
+            })();
+        </script>
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "ExerciseGym",
+                "name": "Revive Fitness",
+                "image": "https://revivefitness.onrender.com/assets/img/gym-floor-one-1280.webp",
+                "url": "https://revivefitness.onrender.com/",
+                "telephone": "+918369944765",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "1st Floor, Ugam Complex, Plot 51, Jairam Tukaram Tandel Marg, Sector 40, Seawoods West",
+                    "addressLocality": "Navi Mumbai",
+                    "addressRegion": "Maharashtra",
+                    "postalCode": "400706",
+                    "addressCountry": "IN"
+                },
+                "openingHoursSpecification": [
+                    {
+                        "@type": "OpeningHoursSpecification",
+                        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+                        "opens": "05:30",
+                        "closes": "00:00"
+                    },
+                    {
+                        "@type": "OpeningHoursSpecification",
+                        "dayOfWeek": "Sunday",
+                        "opens": "09:00",
+                        "closes": "20:00"
+                    }
+                ],
+                "priceRange": "₹250 to ₹9,000"
+            }
+        </script>
+        <title>Revive Fitness | Stay Fit, Feel Fit | Gym in Seawoods West, Navi Mumbai</title>
+    </head>
+    <body>
+        <noscript>You need to enable JavaScript to run this app.</noscript>
+        <div id="root"></div>
+    </body>
+</html>
